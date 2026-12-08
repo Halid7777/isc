@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%270.9em%27 font-size=%2790%27%3E%F0%9F%8E%AF%3C/text%3E%3C/svg%3E">
+  <title>HalTester</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Hal<span>Tester</span></div>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="Сменить тему">🌙</button>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <!-- Данные тестов (каждый тест в отдельном файле) -->
+  <script src="js/data/test1.js"></script>
+  <script src="js/data/test2.js"></script>
+  <script src="js/data/test3.js"></script>
+
+  <!-- Логика приложения -->
+  <script src="js/theme.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
